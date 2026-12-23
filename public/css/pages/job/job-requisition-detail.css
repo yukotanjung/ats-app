@@ -1,0 +1,13 @@
+.form-control:disabled {
+    background-color: white !important;
+}
+
+.label-tab {
+    background: #E5EAEE;
+    color: var(--secondary-blue-600);
+}
+
+.nav-link.active .label-tab {
+    background: var(--secondary-blue-600);
+    color: var(--white);
+}

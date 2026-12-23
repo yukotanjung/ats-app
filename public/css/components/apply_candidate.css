@@ -1,0 +1,36 @@
+table.dataTable>tbody>tr.selected>* {
+    box-shadow: none !important;
+    background-color: white !important;
+}
+
+.selected:active,
+.selected:focus {
+    background-color: white !important;
+}
+
+.dataTables_wrapper .dataTable tbody tr.active th,
+.dataTables_wrapper .dataTable tbody tr.active td,
+.dataTables_wrapper .dataTable tbody tr.selected th,
+.dataTables_wrapper .dataTable tbody tr.selected td {
+    background-color: white !important;
+}
+
+.dataTables_wrapper .dataTable tbody tr.active th,
+.dataTables_wrapper .dataTable tbody tr.active td,
+.dataTables_wrapper .dataTable tbody tr.selected th,
+.dataTables_wrapper .dataTable tbody tr.selected td {
+    background-color: white !important;
+}
+
+.selectbox {
+    width: 1.5rem !important;
+}
+
+select.select2 {
+    opacity: 1;
+}
+
+.check-candidate {
+    width: 24px;
+    height: 24px;
+}

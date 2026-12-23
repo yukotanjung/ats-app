@@ -1,0 +1,17 @@
+/* login */
+.form-login {
+  width: 30.125rem !important;
+  margin: auto;
+  padding: 3.375rem 2.875rem !important;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.25) !important;
+}
+
+.description-login {
+  padding: 11.813rem !important;
+}
+
+.btn-apply {
+  width: 100% !important;
+  padding-top: 0.6rem !important;
+  padding-bottom: 0.6rem !important;
+}

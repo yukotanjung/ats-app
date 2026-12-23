@@ -1,0 +1,248 @@
+.font-size-heading-1 {
+    /* font-family: "Inter"; */
+    font-weight: 700;
+    /* line-height: 106%; */
+    /* font-size: 23.51px !important; */
+    font-size: 1.469rem !important;
+    letter-spacing: -0.2 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-heading-2 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 20.6px !important; */
+    font-size: 1.288rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-heading-3 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 19.35px !important; */
+    font-size: 1.209rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-heading-4 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 18.14px !important; */
+    font-size: 1.134rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-heading-5 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 17px !important; */
+    font-size: 1.063rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-heading-6 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 14.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 1.8 !important;
+    paragraph-spacing: "" !important;
+    "textCase": "UPPERCASE"
+  }
+.font-size-paragraphs-h1 {
+    /* font-family: "Inter"; */
+    font-weight: 700;
+    /* line-height: 120%; */
+    /* font-size: 23.51px !important; */
+    font-size: 1.469rem !important;
+    letter-spacing: -0.2 !important;
+    paragraph-spacing: "" !important;
+    "textCase": ""
+  }
+.font-size-paragraphs-h2 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 20.65px !important; */
+    font-size: 1.291rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-paragraphs-h3 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 120%; */
+    /* font-size: 19.35px !important; */
+    font-size: 1.209rem !important;
+    letter-spacing: 0% !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-paragraphs-h4 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 120%; */
+    /* font-size: 18.14px !important; */
+    font-size: 1.134rem !important;
+    letter-spacing: 0% !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-paragraphs-h5 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 120%; */
+    /* font-size: 17px !important; */
+    font-size: 1.063rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-paragraphs-h6 {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 120%; */
+    /* font-size: 14.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 1.8 !important;
+    paragraph-spacing: "" !important;
+    "textCase": "UPPERCASE"
+  }
+.font-size-paragraphs-text {
+    /* font-family: "Inter"; */
+    font-weight: 300;
+    /* line-height: 150%; */
+    /* font-size: 17px !important; */
+    font-size: 1.063rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-paragraphs-label {
+    /* font-family: "Inter"; */
+    font-weight: 300;
+    /* line-height: 150%; */
+    /* font-size: 15.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-paragraphs-caption {
+    /* font-family: "Inter"; */
+    font-weight: 300;
+    /* line-height: 150%; */
+    /* font-size: 14.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 0.1 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-content-text {
+    /* font-family: "Inter"; */
+    font-weight: 300;
+    /* line-height: 106%; */
+    /* font-size: 17px !important; */
+    font-size: 1.063rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: "" !important;
+    "textCase": ""
+  }
+.font-size-content-text-medium {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 17px !important; */
+    font-size: 1.063rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-content-text-strong {
+    /* font-family: "Inter"; */
+    font-weight: 500;
+    /* line-height: 106%; */
+    /* font-size: 17px !important; */
+    font-size: 1.063rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-content-label {
+    /* font-family: "Inter"; */
+    font-weight: 300;
+    /* line-height: 106%; */
+    /* font-size: 15.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-content-label-medium {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 15.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-content-label-strong {
+    /* font-family: "Inter"; */
+    font-weight: 500;
+    /* line-height: 106%; */
+    /* font-size: 15.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 0 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-content-caption {
+    /* font-family: "Inter"; */
+    font-weight: 300;
+    /* line-height: 106%; */
+    /* font-size: 14.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 0.1 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-content-caption-medium {
+    /* font-family: "Inter"; */
+    font-weight: 400;
+    /* line-height: 106%; */
+    /* font-size: 14.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 0.1 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-content-caption-strong {
+    /* font-family: "Inter"; */
+    font-weight: 500;
+    /* line-height: 106%; */
+    /* font-size: 14.93px !important; */
+    /* font-size: 1.1rem !important; */
+    font-size: 1.1rem !important;
+    letter-spacing: 0.1 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-display-huge-number {
+    /* font-family: "Inter"; */
+    font-weight: 300;
+    /* line-height: 106%; */
+    /* font-size: 23.51px !important; */
+    font-size: 1.469rem !important;
+    letter-spacing: -0.2 !important;
+    paragraph-spacing: 0 !important;
+  }
+.font-size-display-tiny-letters {
+    /* font-family: "Inter"; */
+    font-weight: 300;
+    /* line-height: 106%; */
+    /* font-size: 9px !important; */
+    font-size: 0.563rem !important;
+    letter-spacing: 0.1 !important;
+    paragraph-spacing: 0 !important;
+  }

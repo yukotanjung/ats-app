@@ -1,0 +1,33 @@
+.svg-icon-calendar svg {
+    height: 1.25rem !important;
+    width: 1.25rem !important;
+}
+
+.popover-body {
+    padding: 0 !important;
+}
+
+.fc-event-container {
+    cursor: pointer;
+}
+
+.pic_image {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #512DA8;
+    font-size: 12px;
+    padding-top: 3px;
+    color: #fff;
+    text-align: center;
+    /* line-height: normal; */
+    /* margin: 20px 0; */
+  }
+
+#kt_calendar table td {
+    overflow: auto;
+}
+
+/* .popover {
+    top: 13rem !important;
+} */

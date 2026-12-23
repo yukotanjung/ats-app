@@ -1,0 +1,78 @@
+#modalSchedule .schedule-form {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--disabled-contrast);
+  -webkit-box-shadow: none;
+  box-shadow: none;
+  border-radius: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+#modalSchedule .schedule-form:focus {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+
+#modalSchedule .pic_image,
+#modalReschedule .pic_image {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #512DA8;
+  font-size: 12px;
+  padding-top: 3px;
+  color: #fff;
+  text-align: center;
+}
+
+#modalSchedule .custom-checkbox {
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 8px !important;
+}
+
+#modalSchedule .custom-checkbox::after {
+  width: 8px;
+  height: 16px;
+  border-width: 0 3px 3px 0/*rtl:ignore*/ !important;
+}
+
+#modalSchedule .autocomplete-items {
+  position: absolute;
+  z-index: 99999;
+  background: #ffffff;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  filter: drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.15));
+}
+
+#modalSchedule .autocomplete-items > div {
+  cursor: pointer;
+  margin-bottom: 5px;
+}
+
+#modalSchedule .autocomplete-items > div::hover {
+  background: var(--miscellanous);
+}
+
+#modalSchedule .form-control.form-control-solid {
+  background-color: none !important;
+  border: none !important;
+}
+
+#modalSchedule .form-control.form-control-solid .dropdown-toggle {
+  background-color: #F3F6F9 !important;
+  border: #3F4254 !important;
+}
+
+#modalSchedule .bootstrap-select>.dropdown-toggle.btn-light .filter-option, .bootstrap-select>.dropdown-toggle.btn-secondary .filter-option {
+  color: var(--main-text);
+}
+
+#formSchedule .select2-selection.select2-selection--single{
+  background-color: #F3F6F9;
+  border-color: #F3F6F9 !important;
+  color: #3F4254;
+}

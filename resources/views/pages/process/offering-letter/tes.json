@@ -1,0 +1,21 @@
+{
+    "main": [
+        { "name": "Base Salary", "value": "10000000" },
+        { "name": "Position Allowance", "value": "5000000" },
+        { "name": "Transport Allowance", "value": "500000" },
+        { "name": "Commission Potential", "value": "500000" }
+    ],
+    "additional": [
+        { "name": "thr", "value": "Years of Service ≥ 1 Year 1 * Basic Salary" }
+    ],
+
+    "benefits": [
+        { "name": "Health Insurance", "value": 0 },
+        { "name": "BPJS Ketenagakerjaan", "value": 1 },
+        { "name": "Work Equipment", "value": 0 },
+        { "name": "Religious Holiday Allowance", "value": 1 },
+        { "name": "Stock Options", "value": 1 },
+        { "name": "Other Benefits", "value": "Holiday" }
+
+    ]
+}

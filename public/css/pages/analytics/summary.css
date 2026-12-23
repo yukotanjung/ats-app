@@ -1,0 +1,69 @@
+.cat-type.active,
+.cnh-type.active,
+.ce-type.active,
+.ca-type.active,
+.cg-type.active {
+    color: #ffffff !important;
+    background-color: var(--primary-blue-500);
+}
+.cat-total-item {
+    flex: 1 1 0;
+    width: 0 !important;
+}
+
+.cat-total-item:has(> span#total_applicants),
+.cat-total-item > span#total_applicants {
+    color: #6952E0;
+    border-color: #6952E0 !important;
+}
+.cat-total-item:has(> span#total_qualified),
+.cat-total-item > span#total_qualified {
+    color: #8B7FE8;
+    border-color: #8B7FE8 !important;
+}
+.cat-total-item:has(> span#total_offered),
+.cat-total-item > span#total_offered {
+    color: #FD71EF;
+    border-color: #FD71EF !important;
+}
+.cat-total-item:has(> span#total_hired),
+.cat-total-item > span#total_hired {
+    color: #68D8EE;
+    border-color: #68D8EE !important;
+}
+.cat-total-item:has(> span#total_rejected),
+.cat-total-item > span#total_rejected{
+    color: #B7DAFC;
+    border-color: #B7DAFC !important;
+}
+
+.cat-total-item.active:has(> span#total_applicants),
+.cat-total-item.active > span#total_applicants {
+    color: #FFFFFF;
+    border-color: #6952E0 !important;
+    background-color: #6952E0 !important;
+}
+.cat-total-item.active:has(> span#total_qualified),
+.cat-total-item.active > span#total_qualified {
+    color: #FFFFFF;
+    border-color: #8B7FE8 !important;
+    background-color: #8B7FE8 !important;
+}
+.cat-total-item.active:has(> span#total_offered),
+.cat-total-item.active > span#total_offered {
+    color: #FFFFFF;
+    border-color: #FD71EF !important;
+    background-color: #FD71EF !important;
+}
+.cat-total-item.active:has(> span#total_hired),
+.cat-total-item.active > span#total_hired {
+    color: #FFFFFF;
+    border-color: #68D8EE !important;
+    background-color: #68D8EE !important;
+}
+.cat-total-item.active:has(> span#total_rejected),
+.cat-total-item.active > span#total_rejected{
+    color: #FFFFFF;
+    border-color: #B7DAFC !important;
+    background-color: #B7DAFC !important;
+}

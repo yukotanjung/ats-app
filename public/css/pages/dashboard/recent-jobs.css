@@ -1,0 +1,47 @@
+.card-recent-jobs {
+    padding: 2.313rem 2.188rem !important;
+    border-radius: 0.813rem !important;
+    background: #FFFFFF;
+    border: 1px solid #E2E2E2 !important;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.02) !important;
+}
+
+.jobs-wrapper {
+    overflow-x: auto !important;
+}
+
+.job-link {
+    width: 60px;
+    height: 60px;
+
+    background: #FFFFFF;
+    border: 1px solid #E6E6E6;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.05);
+    border-radius: 0.5rem;
+}
+
+.job {
+    width: 60px;
+    height: 60px;
+}
+
+.is-active-job {
+    height: 5px;
+    /* margin-top: 0.1rem; */
+    border-radius: 0 0 0.5rem 0.5rem;
+}
+.tabbable .nav-tabs {
+   overflow-x: auto;
+   overflow-y:hidden;
+   flex-wrap: nowrap;
+}
+.tabbable .nav-tabs .nav-link {
+  white-space: nowrap;
+}
+
+.dept-desc {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}

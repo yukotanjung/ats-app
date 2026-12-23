@@ -1,0 +1,14 @@
+.px-177 {
+    padding-left: 177px !important;
+    padding-right: 177px !important;
+}
+.success-change-password {
+    display: none;
+}
+.ur-option:hover {
+    box-shadow: 0 0.1rem 1rem 0.25rem rgba(0, 0, 0, 0.05) !important;
+}
+.cel-item {
+    width: 1px;
+    white-space: nowrap;
+}

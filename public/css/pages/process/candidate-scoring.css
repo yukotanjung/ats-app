@@ -1,0 +1,9 @@
+.radio-scoring-form {
+    height: 25px;
+    width: 25px;
+}
+
+.sections {
+    max-height: 300px;
+    overflow-y: auto;
+}

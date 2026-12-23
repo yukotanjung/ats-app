@@ -1,0 +1,21 @@
+.bg-section-1 {
+    width: 100vw !important;
+    min-height: 75vh !important;
+    background-color: #EBEBEB;
+	background-image: url("/media/bg-login.jpg");
+	background-repeat: no-repeat;
+	background-position: center bottom;
+    background-size: cover;
+}
+
+.section-1 {
+    width: 100vw !important;
+    min-height: 75vh !important;
+}
+
+.section-2 {
+    width: 100vw !important;
+    min-height: 13rem !important;
+    height: fit-content;
+    background-color: #FFFFFF;
+}

@@ -1,0 +1,49 @@
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.label-tab {
+    background: #E5EAEE;
+    color: var(--secondary-blue-600);
+}
+
+.nav-link.active .label-tab {
+    background: var(--secondary-blue-600);
+    color: var(--white);
+}
+
+.nav-link.active .text-tab {
+    color: var(--secondary-blue-600);
+}
+
+.fr-separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.fr-separator::before,
+.fr-separator::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid;
+}
+
+.fr-separator::before .fr-separator-primary,
+.fr-separator::after .fr-separator-primary {
+    border-color: var(--primary-blue-500);
+}
+
+.fr-separator::before .fr-separator-danger,
+.fr-separator::after .fr-separator-danger {
+    border-color: var(--primary-red);
+}
+
+.fr-separator:not(:empty)::before {
+    margin-right: .25em;
+}
+
+.fr-separator:not(:empty)::after {
+    margin-left: .25em;
+}

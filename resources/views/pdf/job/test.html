@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            height: 100%;
+        }
+
+        img {
+            width: 150px;
+            height: 50px;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-size: 16px;
+            text-align: center;
+            text-decoration: underline;
+        }
+
+        h2 {
+            font-weight: bold;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        h3 {
+            font-weight: bold;
+            font-size: 12px;
+            text-decoration: underline;
+        }
+
+        h5 {
+            font-weight: normal;
+            font-size: 12px;
+        }
+
+        .content {
+            width: 100%;
+            /* margin-top: -15px;
+            margin-left: 15px; */
+        }
+
+        .photoCandidate {
+            font-weight: bold;
+            font-size: 16px;
+            text-align: center;
+            text-decoration: underline;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        .table th {
+            padding: 8px 8px;
+            border: 1px solid #000000;
+            text-align: left;
+        }
+
+        .table td {
+            padding: 3px 3px;
+            border: 1px solid #000000;
+        }
+
+        .mt-3 {
+            margin-top: 3px;
+        }
+
+        tr th {
+            font-weight: normal;
+            font-size: 12px;
+            text-align: -webkit-left;
+        }
+
+        table.solid {
+            border-style: solid;
+        }
+
+        .check {
+            margin-top: 10px;
+        }
+
+        div.solid {
+            border-style: solid;
+            width: 100%;
+        }
+
+        .check2 {
+            margin-left: 50px;
+        }
+
+        .check4 {
+            margin-left: 30px;
+        }
+
+        .check6 {
+            margin-left: 23px;
+        }
+
+        .solid .check5 {
+            margin-bottom: 15px;
+        }
+
+        .container {
+            display: grid;
+            gap: 10px;
+            padding: 20px;
+        }
+
+        div .content-box {
+            width: 150px;
+            height: 100px;
+            padding: 20px;
+            border: 3px solid;
+        }
+
+        .signature {
+            display: flex;
+            padding-top: 15px;
+        }
+
+        .signature>div {
+            background-color: #f1f1f1;
+            font-size: 10px;
+        }
+
+        .footer {
+            font-size: 10px;
+        }
+
+        .hasil {
+            margin-right: 50px;
+        }
+
+        .posisi {
+            padding-right: 5px;
+            font-weight: lighter;
+        }
+
+        .posisi2 {
+            padding-right: 8px;
+        }
+
+        .table1 {
+            margin-top: -20px;
+            font-size: 10px;
+        }
+
+        .table2 {
+            font-size: 10px;
+        }
+
+        .table3 {
+            font-size: 10px;
+        }
+
+        p.footer {
+            line-height: 1.6;
+            font-weight: normal;
+        }
+
+        .judul {
+            font-size: 10px;
+        }
+
+        .text-header {
+            font-size: 10px;
+        }
+
+        .img-profile {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            width: 50%;
+        }
+
+        .logo-header {
+            text-align: left;
+            font-size: 10px;
+        }
+
+        .footerPage {
+            text-align: right;
+            font-size: 10px;
+            padding-top: 15px;
+        }
+
+        .py-5{
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        .f8{
+            font-size: 8px !important;
+        }
+    </style>
+</head>
+<body class="A4 solid">
+    <section class="logo-header" style="margin-top: 15px; margin-bottom: -15px;">
+        <div>
+        <h1 style="margin-top: -10px;">FORMULIR BIODATA KARYAWAN</h1>
+        <h2 style="margin-top: -9px; font-style: italic;">(APPLICATION FORM)</h2>
+        </div>
+    </section>
+    <div class="container" id="container">
+        <h3>I&nbsp;&nbsp;ORGANIZATIONAL ASSIGMENT (diisi oleh HRD)</h3>
+        <table class="content">
+            <tr>
+                <th style="width:25%">Assigment</th>
+                <th style="width:10%">: Posisi</th>
+                <th style="width:30%">: ______________________________</th>
+                <th style="width:35%">Jabatan : ______________________________</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th>: Bagian</th>
+                <th>: ______________________________</th>
+                <th>Dep : ______________________________</th>
+            </tr>
+            <tr>
+                <th>Cabang Agrinesia</th>
+                <th colspan="3">: ______________________________</th>
+            </tr>
+            <tr><th colspan="4">&nbsp;</th></tr>
+        </table>
+
+        <h3>II&nbsp;&nbsp;PERSONAL DATA</h3>
+        <table class="content">
+            <tr>
+                <th style="width:25%">Nama (sesuai KTP)</th>
+                <th style="width:75%" colspan="2">: _____________________</th>
+            </tr>
+            <tr>
+                <th style="width:25%">Nama Paggilan</th>
+                <th style="width:40%">: _____________________</th>
+                <th style="width:35%">Jenis Kelamin* : Laki-laki / Perempuan</th>
+            </tr>
+            <tr>
+                <th>Gelar Akademik 1</th>
+                <th>: _____________________</th>
+                <th>Gelar Akademik 2 : _____________________</th>
+            </tr>
+            <tr>
+                <th>Contoh Gelar Akademik</th>
+                <th colspan="2">: (Drs; Ir; A.M.K; A.M.Rad; S.E; S.Si; S.P; S.Kep; S.T; M.M; M.B.A; M.S; Mars)</th>
+            </tr>
+            <tr>
+                <th>Kewargenegaraan</th>
+                <th>: _____________________</th>
+                <th>Bahasa : _____________________</th>
+            </tr>
+            <tr>
+                <th>Suku Bangsa</th>
+                <th>: _____________________</th>
+                <th>Agama : _____________________</th>
+            </tr>
+            <tr>
+                <th>Tempat & Tanggal Lahir</th>
+                <th colspan="2">: ______________, ____/____/____</th>
+            </tr>
+            <tr>
+                <th>Negara Tempat Lahir</th>
+                <th colspan="2">: _____________________</th>
+            </tr>
+            <tr>
+                <th>Status Perkawinan*</th>
+                <th colspan="2">: Single / Menikah / Cerai Hidup / Cerai Meninggal</th>
+            </tr>
+            <tr>
+                <th>Tanggal Akta Perkawinan</th>
+                <th colspan="2">:____________________________(sesuai catatan sipil / negara)</th>
+            </tr>
+            <tr><th colspan="3">&nbsp;</th></tr>
+        </table>
+
+        <h3>III &nbsp;COMMUNICATION DATA</h3>
+        <table class="content">
+            <tr>
+                <th style="width:25%">No. HP 1</th>
+                <th style="width:40%" colspan="2">: _____________________</th>
+                <th style="width:35%">No. HP 2 : _____________________</th>
+            </tr>
+            <tr>
+                <th>Email Pribadi</th>
+                <th colspan="3">: _____________________</th>
+            </tr>
+            <tr>
+                <th>Akun Sosial Media (Instagram)</th>
+                <th colspan="3">: _____________________</th>
+            </tr>
+            <tr>
+                <th>Kontak Darurat</th>
+                <th style="width:10%">Nama</th>
+                <th colspan="2">: _____________________</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th style="width:10%">No. Hp</th>
+                <th colspan="2">: _____________________</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th style="width:10%">Hubungan</th>
+                <th colspan="2">: _____________________</th>
+            </tr>
+            <tr><th colspan="3">&nbsp;</th></tr>
+        </table>
+
+        <h3>IV &nbsp;PERSONAL ID'S</h3>
+        <table class="content">
+            <tr>
+                <th style="width: 25%">No.KTP</th>
+                <th style="width: 40%">: ____________________</th>
+                <th style="width: 35%">Lokasi Diterbitkan : _________________________</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th>: Berlaku mulai : ____/___/___ s/d</th>
+                <th>____/____/____</th>
+            </tr>
+            <tr>
+                <th>No.Kartu Keluarga (KK)</th>
+                <th>: ____________________</th>
+                <th>Lokasi Diterbitkan : _________________________</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th>: Berlaku mulai : ____/___/___ s/d</th>
+                <th>____/____/____</th>
+            </tr>
+            <tr>
+                <th>No. SIM A</th>
+                <th>: ____________________</th>
+                <th>Lokasi Diterbitkan : _________________________</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th>: Berlaku mulai : ____/___/___ s/d</th>
+                <th>____/____/____</th>
+            </tr>
+            <tr>
+                <th>No.SIM B</th>
+                <th>: ____________________</th>
+                <th>Lokasi Diterbitkan : _________________________</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th>: Berlaku mulai : ____/___/___ s/d</th>
+                <th>____/____/____</th>
+            </tr>
+            <tr>
+                <th>No.SIM C</th>
+                <th>: ____________________</th>
+                <th>Lokasi Diterbitkan : _________________________</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th>: Berlaku mulai : ____/___/___ s/d</th>
+                <th>____/____/____</th>
+            </tr>
+            <tr>
+                <th>No.SIP/SIK/SIKK/....*</th>
+                <th>: ____________________</th>
+                <th>Lokasi Diterbitkan : _________________________</th>
+            </tr>
+            <tr>
+                <th>(diisi sesuai profesi)</th>
+                <th>: Berlaku mulai : ____/___/___ s/d</th>
+                <th>____/____/____</th>
+            </tr>
+            <tr><th colspan="3">&nbsp;</th></tr>
+        </table>
+
+        <h3>V &nbsp;BANK DETAILS</h3>
+        <table class="content">
+            <tr>
+                <th style="width: 25%">No Rekening Bank Mandiri</th>
+                <th style="width: 40%">: _____________________</th>
+                <th style="width: 35%">Cabang : ___________________________</th>
+            </tr>
+            <tr>
+                <th>Nama Pemilik Rekening</th>
+                <th colspan="2">: _______________________________</th>
+            </tr>
+            <tr><th colspan="3">&nbsp;</th></tr>
+        </table>
+
+        <h3>VI &nbsp;TAX DATA INDONESIA</h3>
+        <table class="content">
+            <tr>
+                <th style="width: 25%">Nomor NPWP</th>
+                <th style="width: 40%">: _____________________</th>
+                <th style="width: 35%">Tanggal Registrasi : ____/____/____</th>
+            </tr>
+            <tr>
+                <th style="font-style: italic;">Unemployement ref no</th>
+                <th colspan="2">: _________________________ (Nomor Surat Keterangan suami tidak bekerja)</th>
+            </tr>
+            <tr><th colspan="3">&nbsp;</th></tr>
+        </table>
+
+        <h3>VII &nbsp;ADDRESS</h3>
+        <table class="content">
+            <tr>
+                <th class="py-5" style="width:20%">Alamat Sesuai KTP</th>
+                <th class="py-5" colspan="4">: _____________________________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">&nbsp; _____________________________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">RT / RW</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kelurahan</th>
+                <th class="py-5">: ______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Kecamatan</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kota/Kab</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Provinsi</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kode Pos</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Negara</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">No. Tlp</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">Status Kepemilikan Rumah* (checklist) :</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">[ ] Sendiri [ ] Orang Tua [ ] Sewa [ ] Kost [ ] Saudara [ ] Teman</th>
+            </tr>
+            <tr>
+                <th class="py-5" colspan="5">&nbsp;</th>
+            </tr>
+            <tr>
+                <th class="py-5">Alamat Saat Ini</th>
+                <th class="py-5" colspan="4">: _____________________________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5" style="font-size: 10px; font-style: italic;">(tidak usah diisi jika sama)</th>
+                <th class="py-5" colspan="4">&nbsp; _____________________________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">RT / RW</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kelurahan</th>
+                <th class="py-5">: ______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Kecamatan</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kota/Kab</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Provinsi</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kode Pos</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Negara</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">No. Tlp</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">Status Kepemilikan Rumah* (checklist) :</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">[ ] Sendiri [ ] Orang Tua [ ] Sewa [ ] Kost [ ] Saudara [ ] Teman</th>
+            </tr>
+            <tr>
+                <th class="py-5" colspan="5">&nbsp;</th>
+            </tr>
+            <tr>
+                <th class="py-5">Alamat Orangtua </th>
+                <th class="py-5" colspan="4">: _____________________________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5" style="font-size: 10px; font-style: italic;">(tidak usah diisi jika sama)</th>
+                <th class="py-5" colspan="4">&nbsp; _____________________________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">RT / RW</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kelurahan</th>
+                <th class="py-5">: ______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Kecamatan</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kota/Kab</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Provinsi</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kode Pos</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Negara</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">No. Tlp</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">Status Kepemilikan Rumah* (checklist) :</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">[ ] Sendiri [ ] Orang Tua [ ] Sewa [ ] Kost [ ] Saudara [ ] Teman</th>
+            </tr>
+            <tr>
+                <th class="py-5" colspan="5">&nbsp;</th>
+            </tr>
+            <tr>
+                <th class="py-5">Alamat Darurat</th>
+                <th class="py-5" colspan="4">: _____________________________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5" style="font-size: 10px; font-style: italic;">(Wajib diisi alamat berbeda)</th>
+                <th class="py-5" colspan="4">&nbsp; _____________________________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">RT / RW</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kelurahan</th>
+                <th class="py-5">: ______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Kecamatan</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kota/Kab</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Provinsi</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">Kode Pos</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5">Negara</th>
+                <th class="py-5">: _______________________________</th>
+                <th class="py-5">No. Tlp</th>
+                <th class="py-5">: _______________________________</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">Status Kepemilikan Rumah* (checklist) :</th>
+            </tr>
+            <tr>
+                <th class="py-5"></th>
+                <th class="py-5" colspan="4">[ ] Sendiri [ ] Orang Tua [ ] Sewa [ ] Kost [ ] Saudara [ ] Teman</th>
+            </tr>
+            <tr>
+                <th class="py-5" colspan="5">&nbsp;</th>
+            </tr>
+            <tr>
+                <th class="py-5" colspan="5">&nbsp;</th>
+            </tr>
+        </table>
+
+        <h3>VIII &nbsp;EDUCATION</h3>
+        <table class="content table">
+            <tr>
+                <th rowspan="2" style="font-size:10px !important;padding:2px;text-align:center;width:10%"><b>Jenjang</b></th>
+                <th rowspan="2" style="font-size:10px !important;padding:2px;text-align:center"><b>Nama Institusi Pendidikan</b></th>
+                <th rowspan="2" style="font-size:10px !important;padding:2px;text-align:center"><b>Negara</b></th>
+                <th colspan="2" style="font-size:10px !important;padding:2px;text-align:center"><b>Tahun</b></th>
+                <th rowspan="2" style="font-size:10px !important;padding:2px;text-align:center"><b>Sertifikat</b></th>
+                <th rowspan="2" style="font-size:10px !important;padding:2px;text-align:center"><b>Strata</b></th>
+                <th rowspan="2" style="font-size:10px !important;padding:2px;text-align:center"><b>Jurusan</b></th>
+                <th rowspan="2" style="font-size:10px !important;padding:2px;text-align:center"><b>IPK</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Mulai</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Lulus</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">SD</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">SMP</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">SMU / SMK</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Diploma</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Bachelor</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Profesi / Specialis</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Megister</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Doctor</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+        </table>
+
+        <h3>IX &nbsp;QUALIFICATION</h3>
+        <table class="content table">
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>No</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Jenis Keahlian <br />(bahasa, Komputer, Olahraga, Seni)</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Mulai</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Lulus</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Tingkat Profisiensi* <br />(Beginer/Intermediate/Advance)</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Keterangan</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">1</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">2</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">3</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">4</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">5</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+        </table>
+
+        <h3>X &nbsp;INTERNAL MEDICAL SERVICE</h3>
+        <table class="content table">
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>No</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Penyakit yang Pernah Diderita</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Pernah dirawat pada tanggal (tgl/bln/thn)</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center"><b>Pernah dioprasi pada tanggal (tgl/bln/thn)</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">1</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">2</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">3</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">4</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center">5</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+        </table>
+
+        <table class="content" style="margin-top: 2px;">
+            <tr>
+                <th style="width:3%">1</th>
+                <th style="width:50%">Golongan Darah*: A / B / AB / O</th>
+                <th style="width:47%">Rhesus* : ( + / - )</th>
+            </tr>
+            <tr>
+                <th>2</th>
+                <th>Apakah anda menggunakan kacamata* : Ya / Tidak</th>
+                <th>Jika Ya, Minus / Plus / Slinder: ____________</th>
+            </tr>
+            <tr>
+                <th>3</th>
+                <th colspan="2">Tinggi Badan (cm) : ______ &nbsp;Berat Badan (kg) : ______</th>
+            </tr>
+            <tr>
+                <th>4</th>
+                <th colspan="2">Ukuran Baju : _______ <span>(diisi huruf atau angka, S/M/L/XL atau 14/15/15,5/16 )</span></th>
+            </tr>
+            <tr>
+                <th>5</th>
+                <th colspan="2">Ukuran Celana : _______ <span>(diisi angka, misal: 27/28/29/30/dst)</span></th>
+            </tr>
+            <tr>
+                <th>6</th>
+                <th colspan="2">Ukuran Sepatu : _______ <span>(diisi angka, misal: 27/28/29/30/dst)</span></th>
+            </tr>
+        </table>
+
+        <h3>XI &nbsp;PREVIOUS EMPLOYER (3 pengalaman kerja terakhir)</h3>
+        <table class="content table">
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Dari: ___/___/______ s/d ___/___/______</th>
+                <th style="font-size:10px !important;padding:2px">Status Kepegawaian: </th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Nama Perusahaan : </th>
+                <th style="font-size:10px !important;padding:2px">Kota / Negara :________________/______________</th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Bidang Indusri : </th>
+                <th style="font-size:10px !important;padding:2px">Jabatan : </th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Gaji: Rp. </th>
+                <th style="font-size:10px !important;padding:2px">Alasan Keluar : </th>
+            </tr>
+        </table>
+
+        <table class="content table" style="margin-top: 5px;">
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Dari: ___/___/______ s/d ___/___/______</th>
+                <th style="font-size:10px !important;padding:2px">Status Kepegawaian: </th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Nama Perusahaan : </th>
+                <th style="font-size:10px !important;padding:2px">Kota / Negara :________________/______________</th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Bidang Indusri : </th>
+                <th style="font-size:10px !important;padding:2px">Jabatan : </th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Gaji: Rp. </th>
+                <th style="font-size:10px !important;padding:2px">Alasan Keluar : </th>
+            </tr>
+        </table>
+
+        <table class="content table" style="margin-top: 5px;">
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Dari: ___/___/______ s/d ___/___/______</th>
+                <th style="font-size:10px !important;padding:2px">Status Kepegawaian: </th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Nama Perusahaan : </th>
+                <th style="font-size:10px !important;padding:2px">Kota / Negara :________________/______________</th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Bidang Indusri : </th>
+                <th style="font-size:10px !important;padding:2px">Jabatan : </th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Gaji: Rp. </th>
+                <th style="font-size:10px !important;padding:2px">Alasan Keluar : </th>
+            </tr>
+        </table>
+
+        <h3>XII &nbsp;FAMILY MEMBER</h3>
+        <table class="content table">
+            <tr>
+                <th style="font-size:10px !important;padding:2px;width:20%" rowspan="2">
+                    <div style="text-align:right;"><b>Tipe Keluarga</b></div>
+                    <div><b>Biodata</b></div>
+                </th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;" colspan="4"><b>Keluarga Inti - Jika anak lebih dari 3 orang, hubungi HRD</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Pasangan (Suami Istri)</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Anak Ke-1</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Anak Ke-2</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Anak Ke-3</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Nama Lengkap</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Jenis Kelamin</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Tempat Tanggal Lahir</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Negara Tempat Lahir</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Kewargenegaraan</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Pekerjaan</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Tempat Bekerja</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">No BPJS Kesehatan</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px">Kelas BPJS Kesehaatan</th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+                <th style="font-size:10px !important;padding:2px"></th>
+            </tr>
+        </table>
+
+        <table class="content table" style="margin-top: 2px;">
+            <tr>
+                <th style="font-size:10px !important;padding:2px;width:20%" rowspan="2">
+                    <div style="text-align:right;"><b>Tipe Keluarga</b></div>
+                    <div><b>Biodata</b></div>
+                </th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;" colspan="4"><b>Orang Tuan dan Mertua</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Ayah</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Ibu</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Mertua Pria</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Mertua Wanita</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Nama Lengkap</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Jenis Kelamin</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Tempat Tanggal Lahir</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Negara Tempat Lahir</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Kewargenegaraan</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Pekerjaan</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Tempat Bekerja</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">No BPJS Kesehatan</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Kelas BPJS Kesehaatan</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+        </table>
+
+        <table class="content table" style="margin-top: 2px;">
+            <tr>
+                <th style="font-size:10px !important;padding:2px;width:20%" rowspan="2">
+                    <div style="text-align:right;"><b>Tipe Keluarga</b></div>
+                    <div><b>Biodata</b></div>
+                </th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;" colspan="4"><b>Saudara Kandung</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Kakak 1</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Kakak 2</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Kakak 3</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Kakak 4</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Nama Lengkap</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Jenis Kelamin</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Tempat Tanggal Lahir</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Negara Tempat Lahir</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Kewargenegaraan</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Pekerjaan</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Tempat Bekerja</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">No BPJS Kesehatan</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Kelas BPJS Kesehaatan</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+        </table>
+
+        <h3>XIII &nbsp;BPJS KETENAGAKERJAAN</h3>
+        <table class="content">
+            <tr>
+                <th style="width:25%">Nomor BPJS Ketenagakerjaan</th>
+                <th style="width:40%">: _____________________</th>
+                <th>Ikut Program Jaminan Pensiun* : Ya / Tidak</th>
+            </tr>
+        </table>
+
+        <h3>XIV &nbsp;BPJS KESEHATAN</h3>
+        <table class="content">
+            <tr>
+                <th style="width:25%">Nomor BPJS Kesehatan</th>
+                <th style="width:40%">: _____________________</th>
+                <th style="text-align: left;">Kelas Perawatan* : 1 / 2 / 3</th>
+            </tr>
+        </table>
+
+        <h3>XV &nbsp;HUBUNGAN DENGAN KARYAWAN Agrinesia</h3>
+        <table class="content table">
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:20%"><b>Hubungan</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:30%;"><b>Nama</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:25%;"><b>Bagian / Jabatan</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;width:25%;"><b>Lokasi MK</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Teman</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Saudara Kandung</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Saudara dari Ayah</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">Sauhdara dari Ibu</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+        </table>
+
+        <h3>XVI &nbsp;KETERANGAN LAIN</h3>
+        <table class="content">
+            <tr>
+                <th style="font-weight: bold;">Beri tanda (√) pada kolom Ya / Tidak</th>
+            </tr>
+        </table>
+
+        <table class="content table" style="margin-top: 1px;">
+            <tr>
+                <th style="font-size:10px !important;padding:2px;text-align:center;"><b>No</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;"><b>Keterangan</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;"><b>Ya</b></th>
+                <th style="font-size:10px !important;padding:2px;text-align:center;"><b>Tidak</b></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">1.</th>
+                <th style="font-size:10px !important;padding:2px;">Apakah Anda bersedia kerja lembur ?</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">2.</th>
+                <th style="font-size:10px !important;padding:2px;">Apakah Anda bersedia bekerja pada hari Minggu, Libur nasional atau hari besar ?</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">3.</th>
+                <th style="font-size:10px !important;padding:2px;">Apakah Anda bersedia kerja shift (Pagi, Siang, Malam) ?</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">4.</th>
+                <th style="font-size:10px !important;padding:2px;">Apakah Anda dapat bekerja dalam tim ?</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">5.</th>
+                <th style="font-size:10px !important;padding:2px;">Apakah Anda bersedia ditempatkan di seluruh cabang RS Agrinesia ?</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            <tr>
+                <th style="font-size:10px !important;padding:2px;">6.</th>
+                <th style="font-size:10px !important;padding:2px;">Apakah Anda bersedia melakukan perjalanan dinas ?</th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+                <th style="font-size:10px !important;padding:2px;"></th>
+            </tr>
+            </table>
+            <table class="content" style="margin-top: 2px;">
+            <tr>
+                <th style="font-weight: bold;">* = Pilih salah satu</th>
+            </tr>
+        </table>
+
+        <table class="content" style="margin-top: 2px;">
+            <tr>
+                <th>1. </th>
+                <th>Gaji minimum (gross) perbulannya yang diinginkan Rp. ....................................</th>
+            </tr>
+            <tr>
+                <th>2. </th>
+                <th>Kapan anda dapat bergabung dengan Agrinesia Group ?</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th style="font-weight: bold;">Tanggal ............... Bulan ............ Tahun ..................</th>
+            </tr>
+        </table>
+
+        <p>Demikian, data yang tercantum dalam formulir ini adalah benar dan dapat dipertanggung jawabkan. Apabila dikemudian hari
+        ditemukan adanya ketidak benaran, maka Manajemen Agrinesia Group berhak mengambil tindakan yang diperlukan.</p>
+
+        <p>________________, _____/_____/_____</p>
+        <p>Tanda Tangan dan Nama Jelas</p>
+        <br><br><br>
+        <p>(_________________________)</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+.nav-profile.bg-hover-secondary:hover,
+.nav-profile.bg-hover-secondary:active,
+.nav-profile.bg-hover-secondary:focus {
+    color: #000000 !important;
+    transition: all 0.15s ease;
+}
+.nav-profile.bg-hover-secondary:not(.nav-profile.logout):hover > svg > path,
+.nav-profile.bg-hover-secondary:not(.nav-profile.logout):active > svg > path,
+.nav-profile.bg-hover-secondary:not(.nav-profile.logout):focus > svg > path {
+    fill: #000000 !important;
+    transition: all 0.15s ease;
+}
+.justify-content-space-around {
+    justify-content: space-around;
+}
+.w-max-content {
+    width: max-content;
+}
+.btn-nav-profile {
+    width: 25px;
+    height: 25px;
+}

@@ -1,0 +1,13 @@
+.dataTables_length select {
+    position: absolute !important;
+    margin-top: -4rem !important;
+    display: flex inline-block !important;
+    background-color: #f5f8f9 !important;
+    border: 0 solid #f5f8f9 !important;
+    border-radius: 0.5rem !important;
+    box-sizing: border-box !important;
+}
+
+.dataTables_length:focus-visible {
+    border: 0 solid #d8f5ff !important;
+}

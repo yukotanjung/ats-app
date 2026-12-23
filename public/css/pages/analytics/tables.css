@@ -1,0 +1,19 @@
+th,
+td {
+    white-space: nowrap;
+    font-size: 11px !important;
+}
+
+::-webkit-scrollbar {
+    height: 10px;
+}
+
+.dtfc-right-top-blocker {
+    width: 0px !important;
+}
+
+/* .header-table {
+    font-size: 10px;
+} */
+
+;

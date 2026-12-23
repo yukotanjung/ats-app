@@ -1,0 +1,65 @@
+<div class="row">
+    @include('pages.components.title._title', [
+        'title' => 'Job Posting Report', 
+        'title_sub' => null, 
+        'back' => true,
+        'breadcrumb' => true
+    ])
+
+    <div class="col-12 mb-3">
+        <div class="card card-custom card-border overflow-x-hidden">
+            <div class="card-header border-0 bg-white p-8 m-0">
+                <div class="d-flex flex-column p-0 m-0">
+                    <h3 class="text-color-main-text font-size-heading-1 pb-1">Job Posting Report</h3>
+                    <span class="text-color-text-hierarchy-2 font-size-heading-2">You have <span class="text-color-secondary-blue-600" id="total-jobs">0 Job Posting</span> in total</span>
+                </div>
+
+                <div class="card-toolbar">
+                    <div class="d-flex flex-column gap-8">
+                        <div class="d-flex gap-8">
+                            <div>
+                                <select class="form-control kt-select2 select2 border-radius-select2-8 w-100" id="period_report">
+                                    <option value="all">All Period</option>
+                                    <option value="specific">Choose Period</option>
+                                </select>
+                            </div>
+
+                            <div class="input-icon">
+                                <input type="text" id="search" class="form-control border-radius-8" placeholder="Search...">
+                                <span>
+                                    <i class="flaticon2-search-1 icon-md"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <form id="form-period" style="display: none">
+                            <div class="d-flex gap-8">
+                                <input type="text" class="form-control cursor-pointer border-radius-8 flex-root" placeholder="Start Period" id="period_start" name="period_start" readonly>
+                                <input type="text" class="form-control cursor-pointer border-radius-8 flex-root" placeholder="End Period" id="period_end" name="period_end" readonly>
+                                <button type="submit" class="btn btn-primary font-size-content-label-medium py-0 flex-root" form="form-period" id="submit-period">Submit</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-body px-8 pb-8 pt-0 m-0">
+                <table class="table border-0" id="report">
+                    <thead>
+                        <tr>
+                            <th class="text-color-text-hierarchy-2 font-size-heading-2 w-5">No</th>
+                            <th class="text-color-text-hierarchy-2 font-size-heading-2 w-15">Publish Date</th>
+                            <th class="text-color-text-hierarchy-2 font-size-heading-2 w-45">Vacancy</th>
+                            <th class="text-color-text-hierarchy-2 font-size-heading-2 w-5">Viewer</th>
+                            <th class="text-color-text-hierarchy-2 font-size-heading-2 w-5">Apply</th>
+                            <th class="text-color-text-hierarchy-2 font-size-heading-2 w-15">Application Ratio</th>
+                            <th class="text-color-text-hierarchy-2 font-size-heading-2 w-10">Duration</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>

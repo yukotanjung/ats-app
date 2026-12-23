@@ -1,0 +1,131 @@
+.btn-instagram {
+    border: none;
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);
+}
+.btn-light-primary.btn-tool,
+.btn-light-primary.btn-tool:hover,
+.btn-light-primary.btn-tool:focus {
+    background: var(--primary-blue-100) !important;
+}
+.btn-light-primary.btn-tool:active,
+.btn-light-primary.btn-tool.active {
+    background: var(--primary-blue-500) !important;
+}
+.btn-light-primary.btn-tool:active > span > svg > path,
+.btn-light-primary.btn-tool.active > span > svg > path {
+    fill: var(--white) !important;
+}
+.btn-tool-2 {
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5.95249px);
+    border-color: transparent;
+}
+.btn-tool-2:hover,
+.btn-tool-2:active,
+.btn-tool-2:focus {
+    background: #FFFFFF !important;
+}
+.btn-tool-2:hover > span > svg > path,
+.btn-tool-2:active > span > svg > path,
+.btn-tool-2:focus > span > svg > path {
+    stroke: var(--primary-blue-500) !important;
+}
+.btn-card-offer {
+    border-radius: 9.3px !important;
+}
+.c-block {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+.c-wrap {
+    position: relative;
+    width: 100%;
+    height: 27.87rem;
+}
+.c-img-vignette {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 27.87rem;
+    border-radius: 33.16px;
+    object-fit: cover;
+    z-index: 2;
+    box-shadow: inset 0px 0px 150px #00000050;
+    cursor: pointer;
+}
+.c-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 27.87rem;
+    border-radius: 33.16px;
+    object-fit: cover;
+    z-index: 1;
+}
+.c-title {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+}
+.c-socmed {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: 2;
+}
+.c-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+}
+.c-detail {
+    border-radius: 33.16px;
+}
+.card-view {
+    display: none;
+}
+.filter-container-wrapper {
+    position: fixed;
+    display: none;
+    background: rgba(0, 0, 0, 0.3);
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: 98;
+    transition: all 0.3s ease;
+}
+.filter-container-wrapper.open {
+    display: block;
+}
+.filter-container {
+    position: fixed;
+    width: 430px;
+    height: 100vh;
+    top: 0;
+    right: -430px;
+    padding: 19px 9px;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    gap: 10px;
+    z-index: 99;
+    transition: all 0.3s ease;
+}
+.filter-container.open {
+    left:initial;
+    right: 0;
+}
+
+#explore_loader {
+    top: 60%;
+    left: 55%;
+    transform: translate(-50%,-50%);
+    position: fixed;
+}

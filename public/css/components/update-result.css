@@ -1,0 +1,7 @@
+.radio.radio-success>input:checked~span {
+    background-color: var(--primary-green-500);
+}
+
+.radio.radio-danger>input:checked~span {
+    background-color: var(--primary-red);
+}

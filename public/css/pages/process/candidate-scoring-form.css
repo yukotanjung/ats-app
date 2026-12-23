@@ -1,0 +1,268 @@
+.radio-scoring-form {
+    height: 25px;
+    width: 25px;
+}
+
+.switch. {
+    font-family: 'Inter' !important;
+    font-style: normal !important;
+    font-weight: 500;
+    font-size: 22px;
+}
+.switch.switch-lg input:empty~span {
+    margin: 2px 0;
+    height: 52px;
+    width: 173px;
+    border-radius: 30px;
+}
+
+.switch.switch-lg input:empty~span:before,
+.switch.switch-lg input:empty~span:after {
+    width: 170px;
+    border-radius: 30px;
+}
+
+.switch.switch-lg input:empty~span:after {
+    height: 52px;
+    width: 52px;
+    top: 0;
+    left: 0;
+    margin-left: 0;
+    font-size: 0.75em;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.switch.switch-lg input:checked~span:after {
+    margin-left: 120px;
+    color: #FFFFFF;
+}
+
+.switch.switch-lg input:checked~span:after {
+    margin-left: 120px;
+    color: #FFFFFF;
+}
+
+/* base color */
+.switch.switch-outline input:empty~span:before {
+    border: 2px solid #ABABAB;
+    background-color: transparent;
+}
+.switch.switch-outline input:empty~span:after {
+    background-color: #ABABAB;
+}
+
+.switch.switch-outline input:checked~span:before {
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+}
+.switch.switch-outline input:checked~span:after {
+    background-color: #FFFFFF;
+}
+
+/* checked color scoring */
+.switch.switch-outline.switch-scoring-1 input:checked~span:before {
+    background-color: var(--secondary-red);
+}
+.switch.switch-outline.switch-scoring-1 input:checked~span:after {
+    color: var(--secondary-red);
+    border: 6px solid var(--secondary-red);
+}
+.switch.switch-outline.switch-scoring-2 input:checked~span:before {
+    background-color: var(--secondary-red);
+}
+.switch.switch-outline.switch-scoring-2 input:checked~span:after {
+    color: var(--secondary-red);
+    border: 6px solid var(--secondary-red);
+}
+.switch.switch-outline.switch-scoring-3 input:checked~span:before {
+    background-color: var(--primary-yellow-700);
+}
+.switch.switch-outline.switch-scoring-3 input:checked~span:after {
+    color: var(--primary-yellow-700);
+    border: 6px solid var(--primary-yellow-700);
+}
+.switch.switch-outline.switch-scoring-4 input:checked~span:before {
+    background-color: var(--primary-green-500);
+}
+.switch.switch-outline.switch-scoring-4 input:checked~span:after {
+    color: var(--primary-green-500);
+    border: 6px solid var(--primary-green-500);
+}
+.switch.switch-outline.switch-scoring-5 input:checked~span:before {
+    background-color: var(--primary-green-500);
+}
+.switch.switch-outline.switch-scoring-5 input:checked~span:after {
+    color: var(--primary-green-500);
+    border: 6px solid var(--primary-green-500);
+}
+
+/* inside text */
+.switch input:empty~span:before {
+    font-size: 18px;
+    padding-right: 0;
+    padding-left: 40px;
+    white-space: nowrap;
+    transition: all 0.1s ease;
+}
+.switch input:checked~span:before {
+    font-size: 18px;
+    padding-left: 0;
+    padding-right: 40px;
+    white-space: nowrap;
+    transition: all 0.1s ease;
+}
+.switch.switch-scoring-1 input:empty~span:before {
+    content: "Kurang";
+}
+.switch.switch-scoring-2 input:empty~span:before {
+    content: "Bad";
+}
+.switch.switch-scoring-3 input:empty~span:before {
+    content: "Cukup";
+}
+.switch.switch-scoring-4 input:empty~span:before {
+    content: "Good";
+}
+.switch.switch-scoring-5 input:empty~span:before {
+    content: "Baik";
+}
+
+/* inside number */
+.switch.switch-scoring-1 input:empty~span:after,
+.switch.switch-scoring-1 input:checked~span:after {
+    content: "";
+    font-weight: 500;
+    font-size: 22px;
+}
+.switch.switch-scoring-1 input:checked~span:after {
+    font-family: 'Inter' !important;
+    width: 44px;
+    height: 44px;
+    top: 3px;
+}
+
+.switch.switch-scoring-2 input:empty~span:after,
+.switch.switch-scoring-2 input:checked~span:after {
+    content: "2";
+    font-weight: 500;
+    font-size: 22px;
+}
+.switch.switch-scoring-2 input:checked~span:after {
+    font-family: 'Inter' !important;
+    width: 44px;
+    height: 44px;
+    top: 3px;
+}
+
+.switch.switch-scoring-3 input:empty~span:after,
+.switch.switch-scoring-3 input:checked~span:after {
+    content: "";
+    font-weight: 500;
+    font-size: 22px;
+}
+.switch.switch-scoring-3 input:checked~span:after {
+    font-family: 'Inter' !important;
+    width: 44px;
+    height: 44px;
+    top: 3px;
+}
+
+.switch.switch-scoring-4 input:empty~span:after,
+.switch.switch-scoring-4 input:checked~span:after {
+    content: "4";
+    font-weight: 500;
+    font-size: 22px;
+}
+.switch.switch-scoring-4 input:checked~span:after {
+    font-family: 'Inter' !important;
+    width: 44px;
+    height: 44px;
+    top: 3px;
+}
+
+.switch.switch-scoring-5 input:empty~span:after,
+.switch.switch-scoring-5 input:checked~span:after {
+    content: "";
+    font-weight: 500;
+    font-size: 22px;
+}
+.switch.switch-scoring-5 input:checked~span:after {
+    font-family: 'Inter' !important;
+    width: 44px;
+    height: 44px;
+    top: 3px;
+}
+
+.scoring-form {
+    background: transparent;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+}
+
+/* .scoring-form::placeholder {
+    color: var(--high-contrast) !important;
+} */
+
+.scoring-form.scoring-form-title {
+    border: none;
+    border-bottom: 1px dashed var(--disabled-contrast);
+}
+
+.scoring-form.scoring-form-question {
+    border: none;
+}
+
+.scoring-title-form:focus {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+.scoring-form:not(:placeholder-shown),
+.scoring-form:focus {
+    border-bottom: 1px solid var(--disabled-contrast);
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.separator::before,
+.separator::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid;
+}
+
+.separator::before .separator-primary,
+.separator::after .separator-primary {
+    border-color: var(--primary-blue-500);
+}
+
+
+.separator::before .separator-danger,
+.separator::after .separator-danger {
+    border-color: var(--primary-red);
+}
+
+.separator:not(:empty)::before {
+    margin-right: .25em;
+}
+
+.separator:not(:empty)::after {
+    margin-left: .25em;
+}
+
+.score-candidate.passed {
+    color: var(--primary-green-500) !important;
+    border: 1px solid var(--primary-green-500) !important;
+}
+
+.score-candidate.failed {
+    color: var(--primary-red) !important;
+    border: 1px solid var(--primary-red) !important;
+}

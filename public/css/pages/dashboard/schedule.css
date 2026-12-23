@@ -1,0 +1,47 @@
+.card-schedule {
+    /* padding: 2.313rem 2.188rem !important; */
+    border-radius: 0.813rem !important;
+    background: #FFFFFF;
+    border: 1px solid #E2E2E2 !important;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.02) !important;
+}
+
+.schedule-date-wrapper {
+    width: 35px;
+    height: 51px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.pic {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.schedule-bullet {
+    width: 8px !important;
+}
+
+.mh-card {
+    min-height: 15rem;
+}
+
+#listDate .schedule-date-wrapper {
+    color: var(--high-contrast) !important;
+    transition: none;
+}
+
+#listDate .schedule-date-wrapper.active {
+    background: var(--secondary-blue-600) !important;
+    color: var(--white) !important;
+}
+
+.interview-schedule-dashboard:hover {
+	background-color: aliceblue;
+}
+
+.talent-list:hover {
+	background-color: aliceblue;
+}

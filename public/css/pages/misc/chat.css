@@ -1,0 +1,12 @@
+.emoji-menu {
+    top: -250px;
+    border-radius: 0.5rem;
+}
+
+.chat-list-name,
+.chat-list-msg {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}

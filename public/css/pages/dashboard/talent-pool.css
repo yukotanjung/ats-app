@@ -1,0 +1,96 @@
+.card-talent-pool {
+    border-radius: 0.813rem !important;
+    background: #FFFFFF;
+    border: 1px solid #E2E2E2 !important;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.02) !important;
+}
+
+.card-header-talent-pool {
+    padding: 2rem 1.75rem !important;
+    border-radius: 0.813rem 0.813rem 0rem 0rem !important;
+}
+
+.talent-pool-item {
+    /* padding: 1.125rem !important; */
+    background-color: #F4F6FA !important;
+    border-radius: 0.813rem !important;
+    flex: 0 0 45%;
+    margin: 0px auto;
+    -webkit-border-radius: 0.813rem !important;
+    -moz-border-radius: 0.813rem !important;
+    -ms-border-radius: 0.813rem !important;
+    -o-border-radius: 0.813rem !important;
+    transition: 0.5s;
+    -webkit-transition: 0.5s;
+    -moz-transition: 0.5s;
+    -ms-transition: 0.5s;
+    -o-transition: 0.5s;
+}
+
+.talent-pool-item:hover a {
+    color: rgb(10, 132, 255) !important;
+    transition: 0.5s;
+    -webkit-transition: 0.5s;
+    -moz-transition: 0.5s;
+    -ms-transition: 0.5s;
+    -o-transition: 0.5s;
+}
+
+.talent-pool-item:hover {
+    filter: drop-shadow(0px 0px 5px rgba(0, 0, 0, 0.25));
+    -webkit-filter: drop-shadow(0px 0px 5px rgba(0, 0, 0, 0.25));
+}
+
+.svg-talent-pool {
+    margin-bottom: 2.5rem !important;
+    margin-top: 0.813rem !important;
+}
+
+.shape-card-body {
+    height: 60px;
+    border-radius: 0 0 0.813rem 0.813rem;
+}
+
+.card-spacer-talent-pool {
+    padding: 2rem 2.25rem 0 2.25rem !important;
+}
+
+.nav-tabs .nav-link.active,
+.nav-tabs .nav-item.show .nav-link {
+    color: #0A84FF !important;
+    background-color: #ffffff;
+    border-color: #E6E6E6 #E6E6E6 #E6E6E6;
+    border: 1px solid #E6E6E6;
+    border-bottom-color: rgb(10, 132, 255);
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom: 5px solid #0A84FF;
+    border-bottom-left-radius: 9px;
+    border-bottom-right-radius: 9px;
+}
+
+.nav-tabs {
+    border: none;
+}
+
+.nav-tabs .nav-link {
+    background-color: #fff;
+    border: 1px solid #E6E6E6;
+    border-radius: 9px;
+    -webkit-border-radius: 9px;
+    -moz-border-radius: 9px;
+    -ms-border-radius: 9px;
+    -o-border-radius: 9px;
+}
+
+
+.selected{
+    background-color: red;
+}
+
+.dept-desc {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
