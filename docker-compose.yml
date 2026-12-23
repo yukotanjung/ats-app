@@ -1,0 +1,17 @@
+services:
+  ats-app:
+    build: .
+    container_name: ats-app
+    ports:
+      - "8001:80"
+    volumes:
+      - .:/var/www/html
+      - ats_app_vendor:/var/www/html/vendor
+      - ats_app_storage:/var/www/html/storage
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+volumes:
+  ats_app_vendor:
+  ats_app_storage:
